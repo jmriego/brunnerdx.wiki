@@ -6,7 +6,7 @@ With your Arduino connected, when you open the App you'll see a screen similar t
 ![image](https://user-images.githubusercontent.com/15045950/108774216-4aa71300-7557-11eb-81a9-aa1215272ff5.png)
 
 ## 1. Setting up your Arduino
-The first time you run it you need to **click on "Upload Firmware"**.
+The first time you run it you need to **click on "Upload Firmware"** and after it completes uploading **click on "Detect Ports"**.
 
 This will install the firmware to make your Arduino Micro look like a Force Feedback Joystick.
 
