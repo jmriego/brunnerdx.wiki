@@ -10,7 +10,7 @@ The program will try connecting to the Arduino and CLS2Sim shortly after running
 How strong do you want the forces to be
 
 ## Delay
-This option helps mapping the axes in some games. There are games that detect which axes is the first axis to be moved. When you are running this you will have the Brunner device and the Arduino device x and y axes moving at the same time. You want to map the Arduino axes if you want force feedback.
+This option helps mapping the axes in some games. There are games that detect which axis is the first axis to be moved. When you are running this you will have the Brunner device and the Arduino device x and y axes moving at the same time. You want to map the Arduino axes if you want force feedback.
 
 This solution involves setting the delay at let's say 5 seconds, then moving the joystick (only the Brunner will move as the Arduino is delayed) then you click on the game on whatever control you want to map and then after a few seconds the Arduino will move and the game will detect it.
 
