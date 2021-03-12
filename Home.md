@@ -6,7 +6,9 @@ With your Arduino connected, when you open the App you'll see a screen similar t
 ![image](https://user-images.githubusercontent.com/15045950/108774216-4aa71300-7557-11eb-81a9-aa1215272ff5.png)
 
 ## 1. Setting up your Arduino
-The first time you run it you need to **click on "Upload Firmware"** and after it completes uploading **click on "Detect Ports"**.
+The first time you run it and after certain updates you need to **click on "Upload Firmware"**.
+
+After it completes **click on "Detect Ports"** as the Arduino port might have changed because of the firmware changing.
 
 This will install the firmware to make your Arduino Micro look like a Force Feedback Joystick.
 
@@ -16,9 +18,9 @@ If that's not the case you can choose a different port.
 
 ## 2. Setting up Brunner CLS2Sim to accept remote control
 You need to go into settings and under the Remote control section, mark these options:
-* Enabled
-* External control
-* Send UDP response back to sender
+- [x] Enabled
+- [x] External control
+- [x] Send UDP response back to sender
 
 ![image](https://user-images.githubusercontent.com/15045950/108774421-8d68eb00-7557-11eb-982d-686ebac2362b.png)
 
