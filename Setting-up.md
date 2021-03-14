@@ -2,7 +2,7 @@ Welcome to the BrunnerDX wiki!
 
 # Set up
 
-With your Arduino connected, when you open the App you'll see a screen similar to this:
+With your Arduino connected, when you open the app you'll see a screen similar to this:
 ![image](https://user-images.githubusercontent.com/15045950/108774216-4aa71300-7557-11eb-81a9-aa1215272ff5.png)
 
 ## 1. Setting up your Arduino
@@ -30,3 +30,6 @@ Under options, make sure the IP and UDP port are the same as in the CLS2Sim app.
 You can see how the IP (127.0.0.1) and the UDP port (15090) match in the two screenshots above.
 
 Your numbers might be different but the only thing that matters is that they are the same in both apps
+
+Also you want to activate roll and pitch in the main screen:
+![image](https://user-images.githubusercontent.com/15045950/111084320-ad158280-8509-11eb-8329-9006b4a25fed.png)
