@@ -11,7 +11,7 @@ You'll find here anything related to the forces and more frequent parameters.
 How strong do you want the forces to be
 
 ### Delay
-This option helps mapping the axes in some games. There are games that detect which axis is the first axis to be moved. While you are running this program you will have the Brunner device and the Arduino device (x and y axes) moving at the same time. That can be problematic if the game sees two joysticks moving and it doesn't let you choose which one to map. You want to map the Arduino axes for getting force feedback.
+This option helps mapping the axes in some games. There are games that detect which device and axis is the first to be moved. While you are running this program you will have the Brunner device and the Arduino device (x and y axes) moving at the same time. That can be problematic if the game sees two joysticks moving and it doesn't let you choose which one to map. You want to map the Arduino axes for getting force feedback.
 
 This solution involves setting the delay at let's say 5 seconds, then moving the joystick (only the Brunner will move as the Arduino is delayed) then you click on the game on whatever control you want to map and then after a few seconds the Arduino will move and the game will detect it.
 
