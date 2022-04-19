@@ -3,7 +3,7 @@ In the [Setting up](wiki/Setting-up) you can find the explanation for the option
 Besides those, there are some other options. They are divided between the `Profile` and the `Options` tabs
 
 ## Profile tab
-![BrunnerDX profile](https://user-images.githubusercontent.com/15045950/141687003-76121cc8-c903-447d-bea4-24100670033d.jpg)
+![BrunnerDX profile](https://user-images.githubusercontent.com/15045950/164105803-949c231a-4819-4658-8c58-8e7f7d95b7ee.png)
 
 You'll find here anything related to the forces and more frequent parameters.
 
@@ -17,15 +17,24 @@ This solution involves setting the delay at let's say 5 seconds, then moving the
 
 Of course remember to set the delay back to 0 to play! Forces will be deactivated while the delay is active.
 
+### Default Spring
+Make the joystick act as a spring if there is no sim being played. This is similar to the way a MS FFB2 joystick used to behave. If you don't mark this and you are not playing any sim, the joystick will just be limp.
 
-## Options tab
-![BrunnerDX options](https://user-images.githubusercontent.com/15045950/141686832-6ee8a6e9-12a4-4983-969f-c81ccf2618ac.jpg)
+## Connection tab
+![BrunnerDX connection](https://user-images.githubusercontent.com/15045950/164106192-944f23df-4863-4844-b54e-090ee05c6075.png)
 
 You'll find here options related to connecting to CLS2Sim.
+
+### CLS2Sim IP
+IP in which CLS2Sim is running. Please check [Setting up](wiki/Setting-up) if you haven't connected already.
+
+### CLS2Sim UDP port
+UDP port in which CLS2Sim is running. Please check [Setting up](wiki/Setting-up) if you haven't connected already.
 
 ### Open CLS2Sim
 Open CLS2Sim in `External control` mode on opening BrunnerDX.
 This will automatically disconnect the `External control` mode next time you open CLS2Sim so it makes switching between sims easier.
+Setting this option will automatically open CLS2Sim so that's just one less button to press.
 
 ### Auto Connect
 It will try connecting to the Arduino and CLS2Sim shortly after opening BrunnerDX.
