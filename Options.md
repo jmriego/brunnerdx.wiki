@@ -1,4 +1,4 @@
-In the [Setting up](wiki/Setting-up) you can find the explanation for the options that are required to connect the Arduino with Brunner CLS2Sim.
+In the [Setting up](Setting-up) you can find the explanation for the options that are required to connect the Arduino with Brunner CLS2Sim.
 
 Besides those, there are some other options. They are divided between the `Profile` and the `Options` tabs
 
